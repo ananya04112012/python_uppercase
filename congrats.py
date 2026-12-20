@@ -1,0 +1,5 @@
+print("===CONGRATULATIONS MESSAGE===")
+a=input("Type something in lower case:")
+print("You typed:", a)
+b=(a.upper())
+print("The output is:",b,"!")
